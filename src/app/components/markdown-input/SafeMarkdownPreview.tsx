@@ -38,7 +38,6 @@ export const SafeMarkdownPreview: React.FC<SafeMarkdownPreviewProps> = ({ conten
       <MarkdownErrorBoundary content={content} fallback={fallbackPreview}>
         <ReactMarkdown 
           remarkPlugins={[remarkMath]}
-          // @ts-expect-error - Version compatibility issues
           rehypePlugins={[rehypeKatex, rehypeHighlight]}
         >
           {content}
@@ -54,7 +53,6 @@ export const SafeMarkdownPreview: React.FC<SafeMarkdownPreviewProps> = ({ conten
       <MarkdownErrorBoundary content={content} fallback={fallbackPreview}>
         <ReactMarkdown 
           remarkPlugins={[remarkMath]}
-          // @ts-expect-error - Version compatibility issues
           rehypePlugins={[rehypeKatex, rehypeHighlight]}
         >
           {content}
@@ -63,7 +61,6 @@ export const SafeMarkdownPreview: React.FC<SafeMarkdownPreviewProps> = ({ conten
     }>
       <ReactMarkdown 
         remarkPlugins={[remarkGfm, remarkMath]}
-        // @ts-expect-error - Version compatibility issues with unified ecosystem
         rehypePlugins={[rehypeKatex, rehypeHighlight]}
       >
         {content}
